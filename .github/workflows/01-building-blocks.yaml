@@ -14,9 +14,7 @@ jobs:
     steps: 
       - name: Multi-line bash
         run: |
-          echo "I"
-          echo "Will"
-          echo "Fail"
-          exit 1
+          echo "Works this time"
+          exit 0
       - name: Say goodbye
         run: echo "test"
